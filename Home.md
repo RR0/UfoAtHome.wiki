@@ -1,9 +1,5 @@
 > "The medium is the message" - Marshall McLuhan, _Understanding media_, 1964
 
-[[UFOAtHome.png|alt=UFO@home]]
-
-The UFO@home project aims to provide a standardized and efficient way to report and replay UFO sightings.
-
 ## Requirements
 * [Presentation slides](https://Applet.ppt)
 * [User interface protoype](PhenomenonVisualEdit.html)
