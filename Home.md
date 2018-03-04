@@ -1,7 +1,7 @@
 > "The medium is the message" - Marshall McLuhan, _Understanding media_, 1964
 
 ## Requirements
-* [Presentation slides](https://Applet.ppt)
+* [Presentation slides](https://docs.google.com/presentation/d/e/2PACX-1vRAtGhDidySLplQF2L5aJ0cRmxy7WzyAXOsR8ssox2P25jIQA1JXZvme1usQXcKO4tzuSoISDWjJ-5t/pub?start=true&loop=true&delayms=10000)
 * [User interface protoype](PhenomenonVisualEdit.html)
 
 ## References:
